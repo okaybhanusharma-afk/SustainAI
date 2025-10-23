@@ -1,0 +1,2 @@
+backend/artifacts/*.pkl filter=lfs diff=lfs merge=lfs -text
+backend/GlobalWeatherRepository.csv filter=lfs diff=lfs merge=lfs -text
