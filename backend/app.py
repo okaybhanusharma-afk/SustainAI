@@ -13,7 +13,7 @@ warnings.filterwarnings("ignore")
 app = Flask(__name__)
 CORS(app)
 
-# --- GLOBAL VARIABLE FOR WEATHER DATA ---
+# --- GLOBAL VARIABLE FOR WEATHER DATA ------
 weather_data_df = None
 # -------------------------------------------
 

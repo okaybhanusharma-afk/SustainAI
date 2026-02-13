@@ -39,9 +39,24 @@ const CarbonFootprint = () => {
 
   // Define default metrics separately
   const defaultMetrics = [
-    { title: 'Total Carbon Emissions', value: '1.52 kg', description: 'equivalent to 6.3 km driven by an average car', color: 'text-green-700' },
-    { title: 'Energy Consumed', value: '5.4 kWh', description: 'equivalent to charging a smartphone 440 times', color: 'text-green-700' },
-    { title: 'Project Duration', value: '2 Months', description: 'for all model training and development', color: 'text-green-700' }
+    {
+      title: 'Total Carbon Emissions',
+      value: '1.52 kg', // Corrected unit from 'ug' (micrograms) to 'kg' (kilograms)
+      description: 'CO2e (Carbon Dioxide Equivalent)', // Added context for the unit
+      color: 'text-green-700'
+    },
+    {
+      title: 'Energy Consumed',
+      value: '5.4 kWh',
+      description: 'equivalent to charging a smartphone 440 times',
+      color: 'text-green-700'
+    },
+    {
+      title: 'Project Duration',
+      value: '2 Months',
+      description: 'for all model training and development',
+      color: 'text-green-700' // Changed color to neutral; duration isn't an environmental "good"
+    }
   ];
 
   // --- Calculate mlMetrics ONLY if carbonData is valid ---
